@@ -14,8 +14,8 @@ Each section we want to cover will have a link to a new page for you to read to 
 
 ### Search, then ask Methodology
 
-First, before anything, we will learn about a fundamental methodology for mentorship in the app factory, the [search then ask](./Search then Ask) methodology for learning new topics and interacting with your mentors.
+First, before anything, we will learn about a fundamental methodology for mentorship in the app factory, the [search then ask](./Search-then-Ask) methodology for learning new topics and interacting with your mentors.
 
 ### Command Line Interface
 
-While most tasks on the computer can now be done using the **GUI** (graphical user interface) or the ability to move the mouse and click to control a program, in the developer world this is often not the case. Many developer tools are developed for the **CLI** (Command Line Interface) so it is essential that you learn to work on the [command line](./Command Line Interface) in order to perform basic development tasks directly and with more control.
+While most tasks on the computer can now be done using the **GUI** (graphical user interface) or the ability to move the mouse and click to control a program, in the developer world this is often not the case. Many developer tools are developed for the **CLI** (Command Line Interface) so it is essential that you learn to work on the [command line](./Command-Line-Interface) in order to perform basic development tasks directly and with more control.
