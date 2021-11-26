@@ -30,4 +30,4 @@ Mentors can help you along the way to the right answer, but think of them as a t
 
 
 
-[Return to Home](./#first-steps)
+[Return to Home](./#search-then-ask-methodology)
