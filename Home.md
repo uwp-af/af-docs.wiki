@@ -19,3 +19,7 @@ First, before anything, we will learn about a fundamental methodology for mentor
 ### Command Line Interface
 
 While most tasks on the computer can now be done using the **GUI** (graphical user interface) or the ability to move the mouse and click to control a program, in the developer world this is often not the case. Many developer tools are developed for the **CLI** (Command Line Interface) so it is essential that you learn to work on the [command line](./Command-Line-Interface) in order to perform basic development tasks directly and with more control.
+
+### Git and Github
+
+Using git and interacting with the extra ui added by github is now central to how the developer workflow works at most if not all companies (barring game development where perforce and svn are often used). The [Git and Github](./Git-And-Github) git and github section will link you to tutorials on working with Git.
