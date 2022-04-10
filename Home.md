@@ -21,3 +21,13 @@ While most tasks on the computer can now be done using the **GUI** (graphical us
 ## Git and Github
 
 Using git and interacting with the extra ui added by github is now central to how the developer workflow works at most if not all companies (barring game development where perforce and svn are often used). The [Git and Github](./Git-And-Github) git and github section will link you to tutorials on working with Git.
+
+# Platform Developers
+
+Let's quickly talk about what each platform can offer for you as experience and give some resources to get you started along with notes about developing apps for the app factory in particular. You can always hop between platforms or learn multiple (it can even be helpful to learn multiple). 
+
+Overall, we currently work with a technology stack that uses firebase (a framework for handling our backend services) and all of our guides will involve working with it. We recommend going to [firebase console](https://console.firebase.google.com) and setting up your own account on there as well. It will make it easier to give you access later, and it's free to start so you can make your own projects as well.
+
+## Web
+
+With this platform, you will be developing web application front ends. You will learn how to work with a common front end framework right now named React, along with a collection of libraries for use with react to make full featured applications in firebase. Our [Web](./Web) Guide will walk you through the basics and what to learn.
